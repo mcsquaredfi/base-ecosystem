@@ -1544,6 +1544,14 @@
     "subcategory": "dex"
   },
   {
+    "name": "gab",
+    "url": "https://gab.fun",
+    "description": "Anonymous posts from people near you. No accounts, no followers, no algorithm. Just your city, talking.",
+    "imageUrl": "/images/partners/gab.png",
+    "category": "consumer",
+    "subcategory": "social"
+  },
+  {
     "name": "Galaxy Exchange",
     "description": "Galaxy provides instant access to cross-chain liquidity from over 100 blockchains, bridges, and liquidity aggregators. Perform non-custodial token swaps and bridging for a wide range of crypto assets, any token to any token, irrespective of the underlying blockchain.",
     "url": "https://galaxy.exchange/",
